@@ -10,3 +10,4 @@ I'm learning Git and version control to track my work
 
 # What I learned today
 - Git tracks changes to the files over time
+- Every commit is a snapshot you can go back to
